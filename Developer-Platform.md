@@ -14,7 +14,7 @@ In either case, there are some basic guidelines for creating the custom controls
 * As of ThereEdge 1.0.2, controls should not overwrite the base set.  Instead, they should have "2" suffix (e.g., "compass2.html", "compass2.css", "compass2.js").  This allows the custom control to persist when updating ThereEdge.
 * Custom toolbars must remain the same height as the base set.
 * If you contact an API, you'll need to add a [Access-Control-Allow-Origin](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin) header to the web server.  For Apache, the [syntax](https://httpd.apache.org/docs/current/mod/mod_headers.html#Header) is `Header Set Access-Control-Allow-Origin http://127.0.0.1:9999`.
-* A developer build of FlashProxy.dll allows the use of the developer console.  Contact me if you need this.
+* A developer build of "FlashProxy.dll" allows the use of the developer console.  Contact me if you need this.
 
 # Migration Options
 
