@@ -4,7 +4,7 @@ In addition to the base set of Flash controls included with the There client, se
 
 There are two ways to migrate these to the ThereEdge platform.
 
-* [Ruffle](https://ruffle.rs/) is a Flash emulator written in Rust and compiled into WebAssembly.  This is the quickest way to bring an existing Flash control into ThereEdge.
+* [Ruffle](https://ruffle.rs/) is a Flash emulator written in [Rust](https://www.rust-lang.org/) and compiled into [WebAssembly](https://developer.mozilla.org/en-US/docs/WebAssembly).  This is the quickest way to bring an existing Flash control into ThereEdge.
 * Rewrite the control in HTML5/CSS/JavaScript.  Although this takes more work, it is generally a better experience and much easier to debug.
 
 # Guidelines
@@ -178,7 +178,7 @@ The framework provides a base set of functions for communicating with the client
 * `There.data` - Global access to the data as described above.
 * `There.variables` - Global access to the current set of variables sent from the client.  The name is always lowercase.
 * `There.fsCommand(command, query)` - Executes a [FSCommand](https://iay.org.uk/there/wiki/FSCommand/) on the client.  The command is a string (e.g., "setWidthHeight") and the optional query is a object that contains the keys and values that will be URL encoded by the function.  Alternatively, the query can be a string that is already properly encoded.
-* `There.guiCommand(query)` - Executes a [GuiCommand](https://iay.org.uk/there/wiki/GuiCommand/) using the same guidelines for the query.
+* `There.guiCommand(query)` - Executes a [GuiCommand](https://iay.org.uk/there/wiki/GuiCommand/) using the same guidelines for the query as `There.fsCommand`.
 * `There.log(level, message)` - Write the message to the "There.log" at the given level.  If the level is not provided, it defaults to 4.
 * `There.fetch(settings)` - Fetches data from the [client services](https://iay.org.uk/there/wiki/ClientServices/) with the following settings:
   * `path` - The path of the service.
