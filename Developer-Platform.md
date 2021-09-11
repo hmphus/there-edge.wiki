@@ -142,9 +142,11 @@ Although this seems like the more terrifying option, it's probably easier than d
 
 There is a [Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler) that can be helpful if the original source to the custom control is no longer available.
 
+[jQuery 3.5.1](https://jquery.com/) is included with ThereEdge platform along with a framework for communicating with the client.
+
 ### Getting Started
 
-For a custom compass, create a "compass2.html" file that is similar to the following:
+The base HTML will look similar to the following example:
 
 ```
 <!DOCTYPE html>
@@ -185,3 +187,35 @@ The framework provides a base set of functions for communicating with the client
   * `success(data, status, jqXHR)` - Called when the request succeeds.
   * `error(jqXHR, status, error)` - Called when the request fails.
   * `complete(jqXHR, status)` - Always called once the request is complete, after the `success` or `error` functions.
+* `There.fetchAsync(settings)` - An [async](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) wrapper for the `There.fetch` function.  This return the status.
+* `There.playSound(name)` - Plays a client sound.  The following names are supported:
+  * dialog appear
+  * open menu
+  * close menu
+  * enabled menu item rollover
+  * disabled menu item rollover
+  * menu item activate
+  * control rollover
+  * control down
+  * control up
+  * control change
+  * permission denied
+  * save button
+  * undo button
+  * typing backspace
+  * typing crlf
+  * typing any character
+  * message recieved
+  * message received
+  * system message
+  * avatar message
+  * system message one
+  * avatar message one
+  * cards game over
+  * cards new hand
+  * cards lose trick
+  * cards take trick
+  * cards your turn
+* `There.stopSound()` - Stops either the "system message" or "avatar message" sounds.
+* `There.setNamedTimer(name, timeout, callback)` - Calls the callback function after the timeout.  Will cancel any existing timer with the same name.
+* `There.clearNamedTimer(name)` - Cancels a timer by name.
