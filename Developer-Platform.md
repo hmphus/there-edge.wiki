@@ -164,3 +164,24 @@ Hello World!
 </body>
 </html>
 ```
+
+### Framework
+
+The framework provides a base set of functions for communicating with the client.
+
+* `There.init(settings)` - Initializes the framework with the following settings:
+  * `data` - A convenient place to store variables used by the control.
+  * `onReady()` - Called once the document, framework, and client bridge are ready.
+  * `onVariable(name, value)` - Called with variables from the client.  The name is always lowercase.
+* `There.data` - Global access to the data as described above.
+* `There.variables` - Global access to the current set of variables sent from the client.  The name is always lowercase.
+* `There.fsCommand(command, query)` - Executes a [FSCommand](https://iay.org.uk/there/wiki/FSCommand/) on the client.  The command is a string (e.g., "setWidthHeight") and the optional query is a object that contains the keys and values that will be URL encoded by the function.  Alternatively, the query can be a string that is already properly encoded.
+* `There.guiCommand(query)` - Executes a [GuiCommand](https://iay.org.uk/there/wiki/GuiCommand/) using the same guidelines for the query.
+* `There.log(level, message)` - Write the message to the "There.log" at the given level.  If the level is not provided, it defaults to 4.
+* `There.fetch(settings)` - Fetches data from the [client services](https://iay.org.uk/there/wiki/ClientServices/) with the following settings:
+  * `path` - The path of the service.
+  * `query` - An object that contains the keys and values that will be URL encoded.
+  * `dataType` - Typically "xml", but may need to be "text" in some cases since the There client sometimes returns invalid XML.
+  * `success(data, status, jqXHR)` - Called when the request succeeds.
+  * `error(jqXHR, status, error)` - Called when the request fails.
+  * `complete(jqXHR, status)` - Always called once the request is complete, after the `success` or `error` functions.
