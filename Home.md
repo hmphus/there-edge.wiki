@@ -15,7 +15,7 @@ In addition, the following Flash controls have been ported to HTML5.
 
 * Teleport
 * Compass
-* VolumeControl (Opens the Settings panel with the Qt version of the volume control)
+* Volume (Opens the Settings panel with the Qt version of the volume control)
 * FunFunder
 * ShortcutBar
 * EmotionsBar
@@ -29,3 +29,45 @@ In addition, the following Flash controls have been ported to HTML5.
 * Gin
 * Motu Motu
 * Habanero Holdem
+
+# FAQ
+
+## Was this software created by Makena?
+No, in the same way that Makena didn't create the Shockwave Flash or Internet Explorer WebBrowser controls.
+
+## What is the goal of this project?
+Adobe, Microsoft, Google, Apple, and many other companies have recommended uninstalling Flash due to security issues.  The Shockwave Flash Player was discontinued on [April 9, 2019](https://helpx.adobe.com/shockwave/shockwave-end-of-life-faq.html).  At the end of 2020, Adobe asked Microsoft to [remove the Shockwave Flash Player from Windows](https://support.microsoft.com/en-us/topic/kb4577586-update-for-the-removal-of-adobe-flash-player-october-27-2020-931521b9-075a-ce54-b9af-ff3d5da047d5) and [enabled a kill switch](https://www.adobe.com/products/flashplayer/end-of-life.html) to prevent the player from operating.
+
+In addition, [Internet Explorer will be retired in 2022](https://blogs.windows.com/windowsexperience/2021/05/19/the-future-of-internet-explorer-on-windows-10-is-in-microsoft-edge/).
+
+This project was designed to provide an alternative to these technologies by using a more secure, modern, and supported platform as a base.
+
+Since this project is open source, everyone has an opportunity to review the code to ensure that it meets their expectations for security.
+
+## Which operating systems are supported?
+Windows 8.1, 10, and 11 have been thoroughly tested.  Windows 8 might work, but has not been tested.  [Windows 7](https://support.microsoft.com/en-us/windows/windows-7-support-ended-on-january-14-2020-b75d4580-2cc7-895a-2c9c-1466d9a53962) is functional as of version 1.0.2, but has some limitations.
+
+## Do I need to change my browser?
+No, you can continue using your favorite browser outside of the There client.
+
+## Why is a patch needed for the There client?
+ActiveX controls are all identified by UUIDs.  For example, the UUID for the Shockwave Flash Player is D27CDB6B-AE6D-11CF-96B8-444553540000.
+
+Since this project includes two replacement ActiveX controls, different UUIDs are required.
+
+Without support from Makena, the only options is to [patch the client](https://github.com/hmphus/there-edge/blob/main/SetupThereEdge/SetupThereEdge.py) to replace these UUIDs.
+
+## How do I install an update?
+A system message will be displayed when an update is available.  Close the client, download the archive, and run setup.exe to install the update.  As of version 1.0.2, controls created by other developers will persist after updates.
+
+## Can I switch between the Flash/IE and Edge clients?
+As long as Flash and IE are still installed, you can choose between the original and patched clients as necessary.
+
+## Can I uninstall Adobe Flash?
+Yes, it is recommended that Flash be uninstalled to secure your system.  Adobe has provided [instructions](https://helpx.adobe.com/flash-player/kb/uninstall-flash-player-windows.html) on how to do this.
+
+## Can I uninstall Internet Explorer?
+Yes, Microsoft has provided [instructions](https://docs.microsoft.com/en-us/troubleshoot/browsers/disable-internet-explorer-windows) how to disable Internet Explorer on Windows 10.  Other versions of Windows have similar instructions.
+
+## Will this fix all of the crashes and issues in There?
+The testing team has consistently noted that the There experience seems more stable since many of the crashes were caused by Flash memory issues.  However, this project only covers a portion of the user interface and doesn't change how the client operates overall.
