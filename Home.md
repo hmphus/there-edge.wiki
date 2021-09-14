@@ -3,37 +3,40 @@
 The stock [There](https://www.there.com/) client uses two ActiveX controls for the UI:
 
 * The [Microsoft Internet Explorer WebBrowser](https://docs.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa752127(v=vs.85)) control which is used within the client to browse the [webapps](https://www.hmph.us/there/to/#/therecentral/there_central.xml).
-* The [Adobe Shockwave Flash](https://helpx.adobe.com/shockwave/shockwave-end-of-life-faq.html) control which is used for most of the toolbars, game huds, ChangeMe, etc...
+* The [Adobe Shockwave Flash Player](https://helpx.adobe.com/shockwave/shockwave-end-of-life-faq.html) control which is used for most of the toolbars, game huds, ChangeMe, etc...
 
-This project includes two new controls which replace the above. Both use the [Microsoft Edge WebView2](https://docs.microsoft.com/en-us/microsoft-edge/webview2/) control, which uses the open source Chromium for rendering.
+This project includes two new controls which replace the above. Both use the [Microsoft Edge WebView2](https://docs.microsoft.com/en-us/microsoft-edge/webview2/) control, which uses the open source [Chromium](https://www.chromium.org/Home) for rendering.
 
-* BrowserProxy - Proxies the IWebBrowser2 interface to the WebView2 control. Also proxies the ThereVoiceTrainer control and fixes the teleport links, both of which normally require Internet Explorer.
-* FlashProxy - Proxies the IShockwaveFlash2 interface to the WebView2 control. Requests to the internal http<nowiki/>://127.0.0.1:9999/ address and [fscommand](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/package.html#fscommand()) calls are forwarded to the client. Flash variables from the client are forwarded to the web controls.
+* [BrowserProxy](https://github.com/hmphus/there-edge/tree/main/BrowserProxy) - Proxies the IWebBrowser2 interface to the WebView2 control. Also proxies the ThereVoiceTrainer control and fixes the teleport links, both of which normally require Internet Explorer.
+* [FlashProxy](https://github.com/hmphus/there-edge/tree/main/FlashProxy) - Proxies the IShockwaveFlash2 interface to the WebView2 control. Requests to the internal http<nowiki/>://127.0.0.1:9999/ address and [fscommand](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/package.html#fscommand()) calls are forwarded to the client. Flash variables from the client are forwarded to the web controls.
 
 
 In addition, the following Flash controls have been ported to HTML5.
 
-* Teleport
-* Compass
-* Volume (Opens the Settings panel with the Qt version of the volume control)
-* FunFunder
-* ShortcutBar
-* EmotionsBar
-* MessageBar
-* ChangeMe
-* ChangeMe Message Dialog
-* Communicator (Opens the IM dialog)
-* Trade
-* Spades
-* Hearts
-* Gin
-* Motu Motu
-* Habanero Holdem
+* [Teleport](https://github.com/hmphus/there-edge/tree/main/Resources/guiman)
+* [Compass](https://github.com/hmphus/there-edge/tree/main/Resources/compass)
+* [Volume](https://github.com/hmphus/there-edge/tree/main/Resources/volumecontrol) (Opens the Settings panel with the Qt version of the volume control)
+* [FunFunder](https://github.com/hmphus/there-edge/tree/main/Resources/funfinder)
+* [ShortcutBar](https://github.com/hmphus/there-edge/tree/main/Resources/shortcutbar)
+* [EmotionsBar](https://github.com/hmphus/there-edge/tree/main/Resources/emotionsbar)
+* [MessageBar](https://github.com/hmphus/there-edge/tree/main/Resources/messagebar)
+* [ChangeMe](https://github.com/hmphus/there-edge/tree/main/Resources/changeme)
+* [ChangeMe Dialog](https://github.com/hmphus/there-edge/tree/main/Resources/changeme)
+* [Communicator](https://github.com/hmphus/there-edge/tree/main/Resources/communicator) (Opens the IM dialog)
+* [Trade](https://github.com/hmphus/there-edge/tree/main/Resources/trade)
+* [Spades](https://github.com/hmphus/there-edge/tree/main/Resources/sg)
+* [Hearts](https://github.com/hmphus/there-edge/tree/main/Resources/sg)
+* [Gin](https://github.com/hmphus/there-edge/tree/main/Resources/sg)
+* [Motu Motu](https://github.com/hmphus/there-edge/tree/main/Resources/sg)
+* [Habanero Holdem](https://github.com/hmphus/there-edge/tree/main/Resources/sg)
+* [Cracked](https://github.com/hmphus/there-edge/tree/main/Resources/sg)
 
 # FAQ
 
 ## Was this software created by Makena?
-No, in the same way that Makena didn't create the Shockwave Flash or Internet Explorer WebBrowser controls.
+No, in the same way that Makena didn't create the Shockwave Flash Player or Internet Explorer WebBrowser controls.
+
+Modern software is often a mix of custom built code, open source projects, and commercial libraries.
 
 ## What is the goal of this project?
 Adobe, Microsoft, Google, Apple, and many other companies have recommended uninstalling Flash due to security issues.  The Shockwave Flash Player was discontinued on [April 9, 2019](https://helpx.adobe.com/shockwave/shockwave-end-of-life-faq.html).  At the end of 2020, Adobe asked Microsoft to [remove the Shockwave Flash Player from Windows](https://support.microsoft.com/en-us/topic/kb4577586-update-for-the-removal-of-adobe-flash-player-october-27-2020-931521b9-075a-ce54-b9af-ff3d5da047d5) and [enabled a kill switch](https://www.adobe.com/products/flashplayer/end-of-life.html) to prevent the player from operating.
@@ -63,11 +66,19 @@ A system message will be displayed when an update is available.  Close the clien
 ## Can I switch between the Flash/IE and Edge clients?
 As long as Flash and IE are still installed, you can choose between the original and patched clients as necessary.
 
-## Can I uninstall Adobe Flash?
-Yes, it is recommended that Flash be uninstalled to secure your system.  Adobe has provided [instructions](https://helpx.adobe.com/flash-player/kb/uninstall-flash-player-windows.html) on how to do this.
+## Can I uninstall the Adobe Shockwave Flash Player?
+Yes, it is recommended that the Shockwave Flash Player be uninstalled to secure your system.  Adobe has provided [instructions](https://helpx.adobe.com/flash-player/kb/uninstall-flash-player-windows.html) on how to do this.
 
 ## Can I uninstall Internet Explorer?
 Yes, Microsoft has provided [instructions](https://docs.microsoft.com/en-us/troubleshoot/browsers/disable-internet-explorer-windows) how to disable Internet Explorer on Windows 10.  Other versions of Windows have similar instructions.
 
 ## Will this fix all of the crashes and issues in There?
 The testing team has consistently noted that the There experience seems more stable since many of the crashes were caused by Flash memory issues.  However, this project only covers a portion of the user interface and doesn't change how the client operates overall.
+
+## Malwarebytes is freaking out... What should I do?
+Please report it to them in the "[ThereEdge installer false positive](https://forums.malwarebytes.com/topic/277421-thereedge-installer-false-positive/)" thread.  Follow their [instructions](https://forums.malwarebytes.com/topic/3228-please-read-before-reporting-a-false-positive/) on how to save a log to attach to the report.
+
+## I'm experiencing slow performance and rubberbanding... What should I do?
+Since this project uses a copy of the There executable with a different name, firewalls may consider it new software and limit the outgoing ports.
+
+There is a help article on "[How to configure firewalls to allow There to work](https://www.hmph.us/there/to/#/help/kb37.xml)" that may be useful.  Use "ThereEdge.exe" instead of "There.exe" when following the steps.
