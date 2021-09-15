@@ -45,10 +45,17 @@ body {
 ruffle-player {
   width:220px;
   height:315px;
+  transition-property:opacity;
+  transition-duration:250ms;
 }
 
 ruffle-player:not([data-ready="1"]) {
   display:none;
+}
+
+ruffle-player[data-teleporting="1"] {
+  opacity:0;
+  pointer-events:none;
 }
 </style>
 <script src="../js/jquery-3.5.1.min.js"></script>
