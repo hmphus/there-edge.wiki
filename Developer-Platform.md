@@ -20,7 +20,7 @@ In either case, there are some basic guidelines for creating the custom controls
 
 ## Ruffle
 
-This options uses a [modified](https://github.com/Molanda/ruffle/tree/setvariable) version of Ruffle which implements the `SetVariable` function.  This is included with the ThereEdge platform.
+This options uses a [modified](https://github.com/Molanda/ruffle/tree/there-edge) version of Ruffle which implements the `set_variable` function and transparent window mode.  This is included with the ThereEdge platform.
 
 ### Example
 The following is a Ruffle wrapper for an example custom compass control with the filename "compass2.html".
@@ -69,7 +69,7 @@ ruffle-player[data-teleporting="1"] {
 ```
 
 * The initial width and height should be modified to the correct values.
-* Ruffle does not currently support a [transparent background](https://github.com/ruffle-rs/ruffle/issues/1752).
+* The included Ruffle build supports a transparent background as of version 1.0.4.
 * There is currently an issue with text entry.  The user must click in the text box with the left button followed by the right button.  I haven't had any success faking the right button click with a [MouseEvent](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent), but will update this if someone finds a solution.
 
 ## HTML5/CSS/JavaScript
