@@ -15,14 +15,14 @@ In addition, the following Flash controls have been ported to HTML5.
 
 * [Teleport](https://github.com/hmphus/there-edge/tree/main/Resources/guiman)
 * [Compass](https://github.com/hmphus/there-edge/tree/main/Resources/compass)
-* [Volume](https://github.com/hmphus/there-edge/tree/main/Resources/volumecontrol) (Opens the Settings panel with the Qt version of the volume control)
+* [Volume](https://github.com/hmphus/there-edge/tree/main/Resources/volumecontrol)
 * [FunFunder](https://github.com/hmphus/there-edge/tree/main/Resources/funfinder)
 * [ShortcutBar](https://github.com/hmphus/there-edge/tree/main/Resources/shortcutbar)
 * [EmotionsBar](https://github.com/hmphus/there-edge/tree/main/Resources/emotionsbar)
 * [MessageBar](https://github.com/hmphus/there-edge/tree/main/Resources/messagebar)
 * [ChangeMe](https://github.com/hmphus/there-edge/tree/main/Resources/changeme)
 * [ChangeMe Dialog](https://github.com/hmphus/there-edge/tree/main/Resources/changeme)
-* [Communicator](https://github.com/hmphus/there-edge/tree/main/Resources/communicator) (Opens the IM dialog)
+* [Communicator](https://github.com/hmphus/there-edge/tree/main/Resources/communicator)
 * [Trade](https://github.com/hmphus/there-edge/tree/main/Resources/trade)
 * [Spades](https://github.com/hmphus/there-edge/tree/main/Resources/sg)
 * [Hearts](https://github.com/hmphus/there-edge/tree/main/Resources/sg)
@@ -39,7 +39,7 @@ No, in the same way that Makena didn't create the Shockwave Flash Player or Inte
 Modern software is often a mix of custom built code, open source projects, and commercial libraries.
 
 ## What is the goal of this project?
-Adobe, Microsoft, Google, Apple, and many other companies have recommended uninstalling Flash due to security issues.  The Shockwave Flash Player was discontinued on [April 9, 2019](https://helpx.adobe.com/shockwave/shockwave-end-of-life-faq.html).  At the end of 2020, Adobe asked Microsoft to [remove the Shockwave Flash Player from Windows](https://support.microsoft.com/en-us/topic/kb4577586-update-for-the-removal-of-adobe-flash-player-october-27-2020-931521b9-075a-ce54-b9af-ff3d5da047d5) and [enabled a kill switch](https://www.adobe.com/products/flashplayer/end-of-life.html) to prevent the player from operating.
+Adobe, Microsoft, Google, Apple, and many other companies have recommended uninstalling Flash due to security issues.  The Shockwave Flash Player was [discontinued on April 9, 2019](https://helpx.adobe.com/shockwave/shockwave-end-of-life-faq.html).  At the end of 2020, Adobe asked Microsoft to [remove the Shockwave Flash Player from Windows](https://support.microsoft.com/en-us/topic/kb4577586-update-for-the-removal-of-adobe-flash-player-october-27-2020-931521b9-075a-ce54-b9af-ff3d5da047d5) and [enabled a kill switch](https://www.adobe.com/products/flashplayer/end-of-life.html) to prevent the player from operating.
 
 In addition, [Internet Explorer will be retired in 2022](https://blogs.windows.com/windowsexperience/2021/05/19/the-future-of-internet-explorer-on-windows-10-is-in-microsoft-edge/).
 
