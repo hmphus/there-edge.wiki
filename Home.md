@@ -83,7 +83,7 @@ Since this project uses a copy of the There executable with a different name, fi
 
 There is a help article on "[How to configure firewalls to allow There to work](https://www.hmph.us/there/to/#/help/kb37.xml)" that may be useful.  Use "ThereEdge.exe" instead of "There.exe" when following the steps.
 
-## When I try to invoke a web command I created in "bedican.xml", I end up at "https://undefined"... What should I do?
+## When I try to invoke a web command I created in "bedican.xml", I end up at "https<nowiki/>://undefined"... What should I do?
 
 The Flash player allows XML that is invalid, while Ruffle parses it according to the [spec](https://www.w3.org/TR/xml/).
 
