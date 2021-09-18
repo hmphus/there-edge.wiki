@@ -82,3 +82,13 @@ Please report it to them in the "[ThereEdge installer false positive](https://fo
 Since this project uses a copy of the There executable with a different name, firewalls may consider it new software and limit the outgoing ports.
 
 There is a help article on "[How to configure firewalls to allow There to work](https://www.hmph.us/there/to/#/help/kb37.xml)" that may be useful.  Use "ThereEdge.exe" instead of "There.exe" when following the steps.
+
+## When I try to invoke a web command I created in "bedican.xml", I end up at "https://undefined"... What should I do?
+
+The Flash player allows XML that is invalid, while Ruffle parses it according to the [spec](https://www.w3.org/TR/xml/).
+
+In particular, `&`, `<`, and `>` must be escaped as `&amp;`, `&lt;`, and `&gt;`, respectively.
+
+For example, the URL for a group IM should be entered as follows:
+
+`<url>https://webapps.prod.there.com/clubs/clubs?op=im&amp;id=123456</url>`
