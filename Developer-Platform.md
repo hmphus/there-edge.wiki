@@ -14,7 +14,7 @@ In either case, there are some basic guidelines for creating the custom controls
 * As of ThereEdge 1.0.2, controls should not overwrite the base set.  Instead, they should have "2" suffix (e.g., "compass2.html").  This allows the custom control to persist when updating ThereEdge.
 * Custom toolbars must remain the same height as the base set.
 * If you contact an API, you'll need to add a [Access-Control-Allow-Origin](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin) header to the web server.  For Apache, the [syntax](https://httpd.apache.org/docs/current/mod/mod_headers.html#Header) is `Header Set Access-Control-Allow-Origin http://127.0.0.1:9999`.
-* A developer build of "FlashProxy.dll" allows the use of the developer console.  Contact me if you need this.
+* A developer console can be enabled by setting the environmental variable `THEREEDGE_DEVELOPER_TOOLS` to 1 and calling `There.fsCommand('openDevTools')` within the script.  This should be removed before release.
 
 # Migration Options
 
@@ -31,6 +31,8 @@ The following is a Ruffle wrapper for an example custom compass control with the
 <head>
 <title>Compass</title>
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="version" content="1.0.0">
+<meta name="author" content="Example">
 <style>
 body {
   margin:0px;
@@ -69,8 +71,10 @@ ruffle-player[data-teleporting="1"] {
 ```
 
 * The initial width and height should be modified to the correct values.
+* The content for the version and author meta data should be set.
 * The included Ruffle build supports a transparent background as of version 1.0.4.
 * There is currently an issue with text entry.  The user must click in the text box with the left button followed by the right button.  I haven't had any success faking the right button click with a [MouseEvent](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent), but will update this if someone finds a solution.
+* The title, version, and author tag content will be displayed on the settings page.
 
 ## HTML5/CSS/JavaScript
 
@@ -90,6 +94,8 @@ The base HTML will look similar to the following example:
 <head>
 <title>Compass</title>
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="version" content="1.0.0">
+<meta name="author" content="Example">
 <link rel="stylesheet" type="text/css" href="compass2.css">
 <script src="../js/jquery-3.5.1.min.js"></script>
 <script src="../js/framework.js"></script>
