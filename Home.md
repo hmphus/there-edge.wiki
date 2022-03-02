@@ -72,8 +72,8 @@ Yes, it is recommended that the Shockwave Flash Player be uninstalled to secure 
 ## Can I uninstall Internet Explorer?
 Yes, Microsoft has provided [instructions](https://docs.microsoft.com/en-us/troubleshoot/browsers/disable-internet-explorer-windows) how to disable Internet Explorer on Windows 10.  Other versions of Windows have similar instructions.
 
-## How do I change the start page for the client browser.
-With version 1.0.6 installed, visit https://webapps.prod.there.com/edge using the client browser.  Note that this is a virtual URL and doesn't work outside the client.
+## How do I change the start page for the client browser?
+With version 1.0.6 or higher installed, visit https://webapps.prod.there.com/edge using the client browser.  Note that this is a virtual URL and doesn't work outside the client.
 
 ## Will this fix all of the crashes and issues in There?
 The testing team has consistently noted that the There experience seems more stable since many of the crashes were caused by Flash memory issues.  However, this project only covers a portion of the user interface and doesn't change how the client operates overall.
